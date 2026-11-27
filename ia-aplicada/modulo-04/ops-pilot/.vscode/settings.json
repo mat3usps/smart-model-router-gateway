@@ -1,0 +1,22 @@
+{
+  // VS Code reads terminal auto-approval rules from User Settings, not Workspace Settings.
+  // Move this map to User Settings for it to take effect. `false` requests approval; it does not block.
+  "chat.tools.terminal.autoApprove": {
+    "npm run": true,
+    "npm run test": true,
+    "npx tsc": true,
+    "node": true,
+    "git status": true,
+    "git diff": true,
+    "git add": true,
+    "git commit": true,
+    "git push": false,
+    "rm -rf": false,
+    "sudo": false,
+    "git push --force": false,
+    "/\\.env(?:\\b|\\.)/": {
+      "approve": false,
+      "matchCommandLine": true
+    }
+  }
+}
